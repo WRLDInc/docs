@@ -48,6 +48,19 @@
         ]
       },
       {
+        "tab": "Build with WRLD",
+        "groups": [
+          {
+            "group": "Custom development",
+            "pages": [
+              "build-with-wrld/overview",
+              "build-with-wrld/draft-in-wrld-builder",
+              "build-with-wrld/partners"
+            ]
+          }
+        ]
+      },
+      {
         "tab": "WRLD.host",
         "groups": [
           {
